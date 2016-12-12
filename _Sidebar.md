@@ -1,2 +1,0 @@
-## ## Introduction / Introducción
-## ## Description / Descripción
